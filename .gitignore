@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch checkpoints / model weights
+*.pth
+*.pt
+!best_model.pth
+!best_model_signatures_combined.pth
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Data sets / raw data
+data/
+
+# Generated test images
+signature1.png
+signature1_rotated.png
+signature2.png
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db
